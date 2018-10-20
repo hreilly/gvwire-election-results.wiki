@@ -12,8 +12,9 @@ The Javascript/JQuery version is mostly present as a proof of concept. Final dep
 
 ## Important Links
 
-CA Secretary of State JSON API and SDK Documentation:
-https://media.sos.ca.gov/json/
+CA Secretary of State JSON API and SDK Documentation: https://media.sos.ca.gov/json/
+
+Fresno County Election Results: https://www.co.fresno.ca.us/departments/county-clerk-registrar-of-voters/election-information/election-results
 
 ## Notes
 
