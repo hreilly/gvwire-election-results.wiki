@@ -1,4 +1,12 @@
+Because having someone update election results all night is too much work.
+
 ## Project Scope
+
+This project involves three moving parts and an API (bless you, state government).
+
+Part 1: Calling, parsing, and displaying data from the CA Secretary of State Election Results API.<br>
+Part 2: Capturing data from a county election website, storing it in a JSON file, and updating the array dynamically.<br>
+Part 3: Parsing and displaying data from Part 2's JSON file.<br>
 
 The Javascript/JQuery version is mostly present as a proof of concept. Final deployment will use the PHP version to ensure maximum deliverability.
 
