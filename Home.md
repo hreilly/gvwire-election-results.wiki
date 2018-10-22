@@ -24,5 +24,8 @@ The simplest way I've found to identify the array keys is to interpret the JSON 
 
 Possible:
 
-[https://github.com/scrapy/scrapy](https://github.com/scrapy/scrapy)<br>
+[https://github.com/scrapy/scrapy](https://github.com/scrapy/scrapy)
+
+In Use:
+
 JQuery
