@@ -22,10 +22,12 @@ The simplest way I've found to identify the array keys is to interpret the JSON 
 
 ## Dependencies
 
-Possible:
-
-[https://github.com/scrapy/scrapy](https://github.com/scrapy/scrapy)
-
 In Use:
 
-JQuery
+JQuery 3.3.1
+[Pandas](https://github.com/pandas-dev/pandas)
+[BeautifulSoup4](https://pypi.org/project/beautifulsoup4/)
+
+Considered:
+
+[https://github.com/scrapy/scrapy](https://github.com/scrapy/scrapy)
