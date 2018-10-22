@@ -18,4 +18,11 @@ Fresno County Election Results: https://www.co.fresno.ca.us/departments/county-c
 
 ## Notes
 
-The simplest way to identify the array keys is to interpret the (i.e. JSON.stringify, json_encode(), etc.) the JSON data and print it to either the console or page.
+The simplest way I've found to identify the array keys is to interpret the JSON data (i.e. JSON.stringify, json_encode(), etc.) and print it to either the console or page.
+
+## Dependencies
+
+Possible:
+
+[https://github.com/scrapy/scrapy](https://github.com/scrapy/scrapy)<br>
+JQuery
