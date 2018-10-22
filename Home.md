@@ -24,9 +24,9 @@ The simplest way I've found to identify the array keys is to interpret the JSON 
 
 In Use:
 
-JQuery 3.3.1
-[Pandas](https://github.com/pandas-dev/pandas)
-[BeautifulSoup4](https://pypi.org/project/beautifulsoup4/)
+JQuery 3.3.1<br>
+[Pandas](https://github.com/pandas-dev/pandas)<br>
+[BeautifulSoup4](https://www.crummy.com/software/BeautifulSoup/)<br>
 
 Considered:
 
