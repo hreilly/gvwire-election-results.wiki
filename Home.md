@@ -25,9 +25,9 @@ The simplest way I've found to identify the array keys is to interpret the JSON 
 In Use:
 
 JQuery 3.3.1<br>
-[Anaconda (Python 3.x)](https://www.anaconda.com/download/)<br>
+[Anaconda (Python 3.x)](https://www.anaconda.com/download/):
 * [Pandas](https://github.com/pandas-dev/pandas)<br>
-* [BeautifulSoup4](https://www.crummy.com/software/BeautifulSoup/) + SoupStrainer<br>
+* [BeautifulSoup4](https://www.crummy.com/software/BeautifulSoup/)(import SoupStrainer, too)<br>
 * Requests
 * JSON
 
