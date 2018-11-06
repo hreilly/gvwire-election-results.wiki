@@ -1,4 +1,4 @@
-Because having someone update election results all night will take too much time :)
+Because having someone update election results all night will take too much time 👍 
 
 ## Project Scope
 
