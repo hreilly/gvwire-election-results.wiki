@@ -6,7 +6,7 @@ This project request arrived on my desk amidst 80 hour weeks of development for 
 
 ## Data
 
-After connecting to the Secretary of State API, incorporating that data only required the thorough identification of the JSON structure and writing the proper key/value calls. I tackled this portion first to establish a proof of concept and give myself time to puzzle out how I wanted to rebuild the Fresno County data. After some research, I decided on using BeautifulSoup to scrape the HTML and Pandas to reinterpret that data to a format I could use. By far, the most difficult part of this project was parsing and reorganizing the reported data from the Fresno County Registrar of Voters. This site, though effective in displaying results on the surface, utilizes tables with utter brute force and a complete disregard for the organizational abilities of table structure. On the entire page, there was one ID. Thankfully, it was on the enclosing div that contained all the tables, meaning I could easily limit my BeautifulSoup. The structure rather evades description, so I'll include an example of the code for a single race: 
+After connecting to the Secretary of State API, incorporating that data only required the thorough identification of the JSON structure and writing the proper key/value calls. I tackled this portion first to establish a proof of concept and give myself time to puzzle out how I wanted to rebuild the Fresno County data. After some research, I decided on using BeautifulSoup to scrape the HTML and Pandas to reinterpret that data to a format I could use. By far, the most difficult part of this project was parsing and reorganizing the reported data from the Fresno County Registrar of Voters. This site, though effective in displaying results on the surface, utilizes tables with utter brute force and a complete disregard for the organizational abilities of table structure. On the entire page, there was one ID. Thankfully, it was on the enclosing div that contained all the tables, meaning I could easily limit my soup. The structure rather evades description, so I'll include an example of the code for a single race: 
 
 ```
 <table width="100%" border="">
@@ -97,7 +97,7 @@ After connecting to the Secretary of State API, incorporating that data only req
 </table>
 ```
 
-Additionally, there was no zero-data page available for Fresno County, so I had to build my concept around the June 5th primary results, which were thankfully still live. To view how I ultimately cleaned up and rebuilt the data from this page, take a look at the fcrov_data.py file, which is (hopefully) thoroughly commented.
+To further complicate things, there was no zero-data page available for Fresno County until 2 days before the results went live, so I had to build my concept around the June 5th primary results page. Ultimately, I ended up needing only about 20 of the 200+ data frames produced by outputting the filtered soup to Pandas - there's a printout in my file drawer with all the arrays numbered. To view how I ultimately cleaned up and rebuilt the data from this page, take a look at the fcrov_data.py file, which is (hopefully) thoroughly commented. 
 
 ## Design
 
