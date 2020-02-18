@@ -107,6 +107,6 @@ I wanted the aesthetic to be clean and easy to navigate, with clear visual demar
 
 ## Live Deployment
 
-November 2018 General Election
-August 2019 Midterm Election
-March 2020 Presidential Primary Election
+November 2018 General Election<br>
+August 2019 Midterm Election<br>
+March 2020 Presidential Primary Election<br>
