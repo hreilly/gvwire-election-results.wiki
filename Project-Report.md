@@ -106,3 +106,7 @@ GV Wire is a bit of a traffic oddity with a near 50/50 split between mobile and 
 I wanted the aesthetic to be clean and easy to navigate, with clear visual demarcations for shifts in data. Much of this design relied on creating classes, IDs, and attributes directly from the data itself when building the elements in the script. This included party affiliations, 'Yes' or 'No' designations, index values, and number data that could be used to sort outcomes. These ended up being fairly straightforward to implement, though it became a bit more complicated for the Fresno County data. I also wanted the hero image and other design elements to feel connected, so I picked a few material design colors and used these for text, horizontal rules, and overlays/elements in the main art. The small decorative SVG icons between sections break down the main art into its two components (the CA bear and Central Valley agriculture) and serve as a visual cue for users to know when data transitions. In terms of typography, GV Wire uses Lato for body copy, so I thought using it for headings would give the page a distinctive look while still feeling connected to the main site. All the font sizes are unique to the page, as I heavily prefer using calc() over percentages or fixed sizes when trying to avoid complex media queries..
 
 ## Live Deployment
+
+November 2018 General Election
+August 2019 Midterm Election
+March 2020 Presidential Primary Election
